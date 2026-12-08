@@ -1,0 +1,1 @@
+# computation-file-for-Short-time-power-noise-in-quantum-batteries-with-overlapping-interactions
