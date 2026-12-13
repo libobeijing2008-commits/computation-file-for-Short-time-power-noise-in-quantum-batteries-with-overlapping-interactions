@@ -1,1 +1,1 @@
-# computation-file-for-Short-time-power-noise-in-quantum-batteries-with-overlapping-interactions
+Charging Noise from Partial Spin Reversals in Quantum Batteries
